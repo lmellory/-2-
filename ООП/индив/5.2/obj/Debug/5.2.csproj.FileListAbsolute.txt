@@ -1,0 +1,10 @@
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\5.2.csproj.AssemblyReference.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\_5._2.Properties.Resources.resources
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\5.2.csproj.GenerateResource.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\5.2.csproj.CoreCompileInputs.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\bin\Debug\5.2.exe.config
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\bin\Debug\5.2.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\bin\Debug\5.2.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\5.2.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\5.2.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\5.2\obj\Debug\voaterapp.Form1.resources

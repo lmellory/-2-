@@ -1,0 +1,7 @@
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\obj\Debug\лаб3.csproj.AssemblyReference.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\obj\Debug\лаб3.csproj.CoreCompileInputs.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\bin\Debug\лаб3.exe.config
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\bin\Debug\лаб3.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\bin\Debug\лаб3.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\obj\Debug\лаб3.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаб3\лаб3\obj\Debug\лаб3.pdb

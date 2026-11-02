@@ -1,0 +1,9 @@
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\obj\Debug\лаба 4.csproj.AssemblyReference.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\obj\Debug\лаба_4.Properties.Resources.resources
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\obj\Debug\лаба 4.csproj.GenerateResource.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\obj\Debug\лаба 4.csproj.CoreCompileInputs.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\bin\Debug\лаба 4.exe.config
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\bin\Debug\лаба 4.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\bin\Debug\лаба 4.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\obj\Debug\лаба 4.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\индив\лаба 4\obj\Debug\лаба 4.pdb

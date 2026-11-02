@@ -1,0 +1,7 @@
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe.config
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\bin\Debug\ConsoleApp1.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.AssemblyReference.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\практика\ConsoleApp1\ConsoleApp1\obj\Debug\ConsoleApp1.pdb

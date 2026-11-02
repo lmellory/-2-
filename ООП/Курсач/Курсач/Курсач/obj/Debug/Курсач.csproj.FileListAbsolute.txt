@@ -1,0 +1,14 @@
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.csproj.AssemblyReference.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.Properties.Resources.resources
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.csproj.GenerateResource.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.csproj.CoreCompileInputs.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\Курсач.exe.config
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\Курсач.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\Курсач.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\DocumentFormat.OpenXml.dll
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\DocumentFormat.OpenXml.xml
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\bin\Debug\DocumentFormat.OpenXml.Framework.xml
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.csproj.Up2Date
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\Курсач\Курсач\Курсач\obj\Debug\Курсач.pdb

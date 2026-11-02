@@ -1,0 +1,10 @@
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль№1.csproj.AssemblyReference.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль_1.Properties.Resources.resources
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль№1.csproj.GenerateResource.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль№1.csproj.CoreCompileInputs.cache
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\bin\Debug\модуль№1.exe.config
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\bin\Debug\модуль№1.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\bin\Debug\модуль№1.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль№1.exe
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль№1.pdb
+C:\Users\Lucky-Buy.md\Desktop\ООП\модуль\модуль№1\obj\Debug\модуль_1.Form1.resources

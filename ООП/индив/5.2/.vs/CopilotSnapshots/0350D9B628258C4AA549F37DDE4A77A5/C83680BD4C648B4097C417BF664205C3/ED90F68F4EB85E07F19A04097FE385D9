@@ -1,0 +1,104 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using voaterapp;
+
+namespace voaterapp
+{
+    public class Voater
+    {
+        public string Fullname { get; set; }
+        public int Pasportnamb { get; set; }
+        public string Address { get; set; }
+
+
+
+        public Voater(string fullname, int pasportnamb, string address)
+        {
+            Fullname = fullname;
+            Pasportnamb = pasportnamb;
+            Address = address;
+        }
+        public string Tostring()
+        {
+            return $"ФИО: {Fullname}, Паспортные данные: {Pasportnamb}, Адресс: {Address}";
+        }
+    }
+}
+class Program
+{
+    // Main для поиска голосователей
+    // Main для поиска голосователей
+    {
+        List<Voater> voters = new List<Voater>
+            {
+                new Voater("Иванов Иван Иванович", 123456, "г. Москва, ул. Ленина, д. 1"),
+                new Voater("Петров Петр Петрович", 654321, "г. Санкт-Петербург, ул. Пушкина, д. 2"),
+                new Voater("Сидоров Сидор Сидорович", 111111, "г. Новосибирск, ул. Гагарина, д. 3"),
+                new Voater("Сидоров Алексей Павлович", 445566, "г. Екатеринбург, ул. Ленина, д. 4")
+            };
+        while (true)
+        {
+            Console.WriteLine("\nВыберите критерий поиска:");
+            Console.WriteLine("1 - Поиск по ФИО");
+            Console.WriteLine("2 - Поиск по адресу");
+            Console.WriteLine("3 - Выход");
+            Console.Write("Ваш выбор: ");
+
+            string choice = Console.ReadLine();
+
+
+
+            if (choice == "1")
+            {
+                Console.Write("Введите ФИО для поиска: ");
+                string fullname = Console.ReadLine();
+                var result = voters.Where(v => v.Fullname.Equals(fullname, StringComparison.OrdinalIgnoreCase)).ToList();
+                if (result.Count > 0)
+                {
+                    Console.WriteLine("Результаты поиска:");
+                    foreach (var voter in result)
+                    {
+                        Console.WriteLine(voter.Tostring());
+                    }
+                }
+                else
+                {
+                    Console.WriteLine("Поиск не дал результатов.");
+                }
+            }
+            else if (choice == "2")
+            {
+                Console.Write("Введите адрес для поиска: ");
+                string address = Console.ReadLine();
+                var result = voters.Where(v => v.Address.Equals(address, StringComparison.OrdinalIgnoreCase)).ToList();
+                if (result.Count > 0)
+                {
+                    Console.WriteLine("Результаты поиска:");
+                    foreach (var voter in result)
+                    {
+                        Console.WriteLine(voter.Tostring());
+                    }
+                }
+                else
+                {
+                    Console.WriteLine("Поиск не дал результатов.");
+                }
+            }
+            else if (choice == "3")
+            {
+                break;
+            }
+            else
+            {
+                Console.WriteLine("Неверный выбор. Попробуйте снова.");
+            }
+        }
+    }
+}
